@@ -1,0 +1,18 @@
+{
+  "name": "hwarang-skills",
+  "version": "0.1.0",
+  "description": "Personal Claude Code skill collection — skill-optimizer (autoresearch-style evolutionary skill tuning), review-answer (self-critique answer improvement), ui-polish (12-technique UI detail audit).",
+  "author": {
+    "name": "junehyeong.lee"
+  },
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "skills",
+    "skill-optimizer",
+    "review-answer",
+    "ui-polish",
+    "autoresearch"
+  ],
+  "skills": ["./skills/"]
+}

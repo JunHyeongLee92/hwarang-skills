@@ -1,0 +1,35 @@
+{
+  "name": "hwarang-skills",
+  "owner": {
+    "name": "junehyeong.lee"
+  },
+  "metadata": {
+    "description": "Personal Claude Code skill collection — skill optimization, answer self-critique, UI audit."
+  },
+  "plugins": [
+    {
+      "name": "hwarang-skills",
+      "source": "./",
+      "description": "Personal Claude Code skill collection — skill-optimizer, review-answer, ui-polish.",
+      "version": "0.1.0",
+      "author": {
+        "name": "junehyeong.lee"
+      },
+      "license": "MIT",
+      "keywords": [
+        "skills",
+        "optimizer",
+        "review",
+        "ui"
+      ],
+      "category": "workflow",
+      "tags": [
+        "skills",
+        "optimization",
+        "review",
+        "ui"
+      ],
+      "strict": false
+    }
+  ]
+}
